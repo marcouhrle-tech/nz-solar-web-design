@@ -156,6 +156,15 @@
       color: #fff;
       background: rgba(255,255,255,0.06);
     }
+    .btn-yellow {
+      background: #F5C518;
+      color: #111;
+    }
+    .btn-yellow:hover {
+      background: #e8b800;
+      transform: translateY(-1px);
+      box-shadow: 0 4px 20px rgba(245,197,24,0.35);
+    }
 
     /* ─── NAV ─── */
     .nav {
@@ -694,7 +703,7 @@
       <li><a href="#pricing">Pricing</a></li>
       <li><a href="#faq">FAQ</a></li>
     </ul>
-    <a href="#contact" class="btn btn-dark nav-cta" style="font-size:0.82rem;padding:9px 18px;">Get your free website →</a>
+    <a href="#contact" class="btn btn-yellow nav-cta" style="font-size:0.82rem;padding:9px 18px;">Get your free website →</a>
     <button class="hamburger" onclick="document.getElementById('mobile-menu').classList.toggle('open')" aria-label="Menu">
       <svg width="22" height="22" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
         <line x1="3" y1="6" x2="19" y2="6"/><line x1="3" y1="11" x2="19" y2="11"/><line x1="3" y1="16" x2="19" y2="16"/>
@@ -707,7 +716,7 @@
   <a href="#services" onclick="document.getElementById('mobile-menu').classList.remove('open')">Services</a>
   <a href="#pricing" onclick="document.getElementById('mobile-menu').classList.remove('open')">Pricing</a>
   <a href="#faq" onclick="document.getElementById('mobile-menu').classList.remove('open')">FAQ</a>
-  <a href="#contact" class="btn btn-dark" onclick="document.getElementById('mobile-menu').classList.remove('open')">Get your free website →</a>
+  <a href="#contact" class="btn btn-yellow" onclick="document.getElementById('mobile-menu').classList.remove('open')">Get your free website →</a>
 </div>
 
 
@@ -749,7 +758,7 @@
         </div>
 
         <div class="hero-actions">
-          <a href="#contact" class="btn btn-dark" style="font-size:0.95rem;padding:13px 24px;">Claim your free website →</a>
+          <a href="#contact" class="btn btn-yellow" style="font-size:0.95rem;padding:13px 24px;">Claim your free website →</a>
           <a href="#process" class="btn btn-outline-light" style="font-size:0.95rem;padding:13px 24px;">See how it works</a>
         </div>
         <p class="hero-note">No lock-in contracts · No hidden fees · You review before paying</p>
@@ -862,103 +871,6 @@
 </section>
 
 
-<!-- ══════════════════════════════════
-     BEFORE / AFTER
-══════════════════════════════════ -->
-<section class="section bg-dark">
-  <div class="container">
-    <div style="text-align:center;margin-bottom:52px;">
-      <span class="section-label" style="color:rgba(255,255,255,0.3);">RESULTS</span>
-      <h2 class="section-title" style="color:#fff;">See the difference we make</h2>
-      <p class="section-sub" style="color:rgba(255,255,255,0.45);margin:0 auto;">We transform outdated, invisible builder websites into fast, professional sites that actually win contracts.</p>
-    </div>
-
-    <div class="ba-grid">
-      <!-- Before -->
-      <div>
-        <span class="ba-label" style="background:rgba(239,68,68,0.12);border:1px solid rgba(239,68,68,0.25);color:#f87171;">
-          <span class="ba-label-dot" style="background:#ef4444;"></span>Before
-        </span>
-        <div class="browser" style="border-radius:var(--radius-md);">
-          <div class="browser-bar">
-            <div class="browser-dot" style="background:#ff5f57;"></div>
-            <div class="browser-dot" style="background:#febc2e;"></div>
-            <div class="browser-dot" style="background:#28c840;"></div>
-            <div class="browser-url">nelsonconstruction.co.nz</div>
-          </div>
-          <div class="browser-body">
-            <!-- Ugly old site mock -->
-            <div style="background:#e8e8e8;padding:18px;">
-              <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;">
-                <span style="font-family:serif;font-weight:900;font-size:0.72rem;color:#333;line-height:1.2;">NELSON<br/>CONSTRUCTION</span>
-                <div style="display:flex;gap:8px;">
-                  <span style="font-size:0.55rem;color:#666;">Home</span>
-                  <span style="font-size:0.55rem;color:#666;">About</span>
-                  <span style="font-size:0.55rem;color:#666;">Contact</span>
-                </div>
-              </div>
-              <div style="background:#c8c8c8;padding:14px;text-align:center;margin-bottom:10px;border-radius:2px;">
-                <div style="font-family:serif;font-size:0.82rem;font-weight:700;color:#444;">Welcome to Our Website</div>
-                <div style="font-size:0.58rem;color:#666;margin-top:4px;">We do construction and building work in Nelson</div>
-                <div style="margin-top:8px;background:#336699;color:#fff;font-size:0.55rem;padding:4px 12px;display:inline-block;border-radius:2px;">Click Here to Contact Us</div>
-              </div>
-              <div style="height:60px;background:#bbb;border-radius:2px;display:flex;align-items:center;justify-content:center;">
-                <span style="font-size:0.6rem;color:#888;">🚧 Site under construction</span>
-              </div>
-            </div>
-          </div>
-        </div>
-        <ul class="ba-checks" style="color:rgba(255,255,255,0.5);">
-          <li><span style="color:#ef4444;font-weight:700;">✗</span> Not showing on Google</li>
-          <li><span style="color:#ef4444;font-weight:700;">✗</span> Broken on mobile</li>
-          <li><span style="color:#ef4444;font-weight:700;">✗</span> No clear call to action</li>
-        </ul>
-      </div>
-
-      <!-- After -->
-      <div>
-        <span class="ba-label" style="background:rgba(74,222,128,0.1);border:1px solid rgba(74,222,128,0.25);color:#4ade80;">
-          <span class="ba-label-dot" style="background:#4ade80;"></span>After
-        </span>
-        <div class="browser" style="border-radius:var(--radius-md);">
-          <div class="browser-bar">
-            <div class="browser-dot" style="background:#ff5f57;"></div>
-            <div class="browser-dot" style="background:#febc2e;"></div>
-            <div class="browser-dot" style="background:#28c840;"></div>
-            <div class="browser-url">nelsonconstruction.co.nz</div>
-          </div>
-          <div class="browser-body">
-            <div style="background:#0d0d0d;padding:18px;">
-              <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:14px;">
-                <span style="font-weight:900;font-size:0.78rem;color:#fff;letter-spacing:-0.03em;">NELSON<br/>BUILDS</span>
-                <div style="display:flex;gap:8px;align-items:center;">
-                  <span style="font-size:0.55rem;color:rgba(255,255,255,0.4);">Projects</span>
-                  <span style="font-size:0.55rem;background:#fff;color:#111;padding:4px 10px;border-radius:3px;font-weight:700;">Get a Quote</span>
-                </div>
-              </div>
-              <div style="font-size:1rem;font-weight:900;color:#fff;letter-spacing:-0.04em;line-height:1.1;margin-bottom:6px;">Nelson's Most<br/>Trusted Builder</div>
-              <p style="font-size:0.58rem;color:rgba(255,255,255,0.45);margin-bottom:10px;line-height:1.5;">Award-winning builds across Nelson Tasman.</p>
-              <div style="display:flex;gap:5px;margin-bottom:12px;">
-                <span style="background:#fff;color:#111;font-size:0.55rem;font-weight:700;padding:5px 10px;border-radius:3px;">Free quote</span>
-                <span style="border:1px solid rgba(255,255,255,0.15);color:rgba(255,255,255,0.5);font-size:0.55rem;padding:5px 10px;border-radius:3px;">Projects</span>
-              </div>
-              <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:4px;">
-                <div style="background:linear-gradient(135deg,#1a3a1a,#2d5a2d);border-radius:4px;height:40px;"></div>
-                <div style="background:linear-gradient(135deg,#152e15,#254525);border-radius:4px;height:40px;"></div>
-                <div style="background:linear-gradient(135deg,#1a3520,#2a4a2a);border-radius:4px;height:40px;"></div>
-              </div>
-            </div>
-          </div>
-        </div>
-        <ul class="ba-checks" style="color:rgba(255,255,255,0.5);">
-          <li><span style="color:#4ade80;font-weight:700;">✓</span> Ranking page 1 for "Nelson builder"</li>
-          <li><span style="color:#4ade80;font-weight:700;">✓</span> Converts on mobile, tablet & desktop</li>
-          <li><span style="color:#4ade80;font-weight:700;">✓</span> Generating 3–5 new enquiries per week</li>
-        </ul>
-      </div>
-    </div>
-  </div>
-</section>
 
 
 <!-- ══════════════════════════════════
@@ -1138,7 +1050,7 @@
           <li>Monthly content updates</li>
           <li>Priority support</li>
         </ul>
-        <a href="#contact" class="btn btn-dark" style="width:100%;justify-content:center;background:#fff;color:#111;">Get started free →</a>
+        <a href="#contact" class="btn btn-yellow" style="width:100%;justify-content:center;">Get started free →</a>
       </div>
 
       <div class="pricing-card pricing-card-default">
@@ -1231,59 +1143,6 @@
 </section>
 
 
-<!-- ══════════════════════════════════
-     ABOUT / WHO WE ARE
-══════════════════════════════════ -->
-<section class="section bg-alt">
-  <div class="container">
-    <div class="about-grid">
-
-      <div class="about-img-wrap">
-        <div class="about-img">
-          <img src="https://placehold.co/560x700/1a1a1a/333?text=Out+of+the+Box+Team" alt="Out of the Box Nelson team" />
-        </div>
-        <div class="about-float">
-          <div class="about-float-icon">
-            <svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round">
-              <path d="M3 9l4 4 8-8"/>
-            </svg>
-          </div>
-          <div>
-            <div class="about-float-title">Local & Independent</div>
-            <div class="about-float-sub">Nelson, New Zealand</div>
-          </div>
-        </div>
-      </div>
-
-      <div>
-        <span class="section-label">WHO WE ARE</span>
-        <h2 class="section-title">Hello, I'm Bren.</h2>
-        <p style="color:var(--color-text-muted);line-height:1.75;font-size:0.95rem;margin-bottom:14px;">
-          I started Out of the Box because I kept watching great Nelson builders lose jobs to competitors with shinier websites. That made no sense to me — the best builder shouldn't lose because of a bad website.
-        </p>
-        <p style="color:var(--color-text-muted);line-height:1.75;font-size:0.95rem;margin-bottom:24px;">
-          So I built a system: design a stunning site for free, prove it works, then charge a small monthly fee that pays for itself with a single job. No risk for you. No excuses for us.
-        </p>
-        <ul class="about-bullets">
-          <li>
-            <div class="about-bullet-dot"></div>
-            <div><strong>Results over everything.</strong><br/><span style="color:var(--color-text-muted);font-size:0.88rem;">We track leads and contracts won — not just traffic.</span></div>
-          </li>
-          <li>
-            <div class="about-bullet-dot"></div>
-            <div><strong>No lock-in contracts.</strong><br/><span style="color:var(--color-text-muted);font-size:0.88rem;">We earn your loyalty month by month through performance.</span></div>
-          </li>
-          <li>
-            <div class="about-bullet-dot"></div>
-            <div><strong>Built for Nelson builders.</strong><br/><span style="color:var(--color-text-muted);font-size:0.88rem;">We know the local market, the competition, and what works here.</span></div>
-          </li>
-        </ul>
-        <a href="#contact" class="btn btn-dark" style="font-size:0.95rem;padding:13px 24px;">Work with us →</a>
-      </div>
-
-    </div>
-  </div>
-</section>
 
 
 <!-- ══════════════════════════════════
@@ -1334,7 +1193,7 @@
         <label class="form-label">Tell us about your goals (optional)</label>
         <textarea class="form-input" rows="3" placeholder="e.g. I want to get more residential renovation enquiries from Nelson homeowners..." style="resize:none;"></textarea>
       </div>
-      <button type="submit" class="btn btn-dark" id="submit-btn" style="width:100%;justify-content:center;font-size:0.95rem;padding:14px;font-size:1rem;">
+      <button type="submit" class="btn btn-yellow" id="submit-btn" style="width:100%;justify-content:center;font-size:0.95rem;padding:14px;font-size:1rem;">
         Claim my free website build →
       </button>
       <p style="margin-top:14px;font-size:0.76rem;color:rgba(255,255,255,0.25);text-align:center;">
